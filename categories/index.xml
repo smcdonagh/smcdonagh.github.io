@@ -1,4 +1,3 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Categories on Senior Lecturer</title>
@@ -6,9 +5,8 @@
     <description>Recent content in Categories on Senior Lecturer</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-uk</language>
-    <copyright>&amp;copy; 2023 Steven McDonagh</copyright>
-    
-	<atom:link href="https://smcdonagh.github.io/categories/index.xml" rel="self" type="application/rss+xml" />
+    <copyright>&amp;copy; 2025 Steven McDonagh</copyright>
+    <atom:link href="https://smcdonagh.github.io/categories/index.xml" rel="self" type="application/rss+xml" />
     
     
   </channel>

@@ -1,4 +1,3 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Homes on Senior Lecturer</title>
@@ -6,54 +5,10 @@
     <description>Recent content in Homes on Senior Lecturer</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-uk</language>
-    <copyright>&amp;copy; 2023 Steven McDonagh</copyright>
-    <lastBuildDate>Wed, 01 Jan 2020 00:00:00 +0000</lastBuildDate>
+    <copyright>&amp;copy; 2025 Steven McDonagh</copyright>
+    <lastBuildDate>Tue, 20 Jun 2023 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://smcdonagh.github.io/home/index.xml" rel="self" type="application/rss+xml" />
     
-	<atom:link href="https://smcdonagh.github.io/home/index.xml" rel="self" type="application/rss+xml" />
-    
-    
-    <item>
-      <title></title>
-      <link>https://smcdonagh.github.io/home/about/</link>
-      <pubDate>Wed, 01 Jan 2020 00:00:00 +0000</pubDate>
-      
-      <guid>https://smcdonagh.github.io/home/about/</guid>
-      <description>Biography I am currently a Senior Lecturer in IDCOM at the University of Edinburgh, working on Computer Vision and Machine Learning problems. Recent research directions include multi-modal, multi-task learning and medical imaging applications.
-Previously I was a Senior Research Scientist with Huawei Technologies&amp;rsquo; Noah&amp;rsquo;s Ark lab and have also held postdoctoral positions with the Biomedical Image Analysis Group, Imperial College London, working with Prof. Ben Glocker, Dr. Bernhard Kainz and Prof.</description>
-    </item>
-    
-    <item>
-      <title>Selected publications</title>
-      <link>https://smcdonagh.github.io/home/publications/</link>
-      <pubDate>Tue, 20 Jun 2023 00:00:00 +0000</pubDate>
-      
-      <guid>https://smcdonagh.github.io/home/publications/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>Teaching</title>
-      <link>https://smcdonagh.github.io/home/teaching/</link>
-      <pubDate>Wed, 01 Jan 2020 00:00:00 +0000</pubDate>
-      
-      <guid>https://smcdonagh.github.io/home/teaching/</guid>
-      <description>Lecturer: Machine Learning in Signal Processing (MSc) - www - (2023-24).
-  Previously, I have taught:
- Guest lecturer: Computer Vision INM460/IN3060 (UG4/MSc), City, University of London (2021).
- Teaching Assistant: Mathematical Methods CO-145 (UG1), Imperial College London (2017).
- Teaching Assistant: Machine Learning and Neural Computation (MSc), Imperial College London (2016).
- Guest lecturer: Advanced Computer Vision (UG4/MSc), Edinburgh (2014).
- Teaching Assistant: Advanced Computer Vision (UG4/MSc), Edinburgh (2012–2014).</description>
-    </item>
-    
-    <item>
-      <title>Contact</title>
-      <link>https://smcdonagh.github.io/home/contact/</link>
-      <pubDate>Mon, 20 Nov 2017 00:00:00 +0000</pubDate>
-      
-      <guid>https://smcdonagh.github.io/home/contact/</guid>
-      <description></description>
-    </item>
     
   </channel>
 </rss>

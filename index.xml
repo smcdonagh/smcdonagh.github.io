@@ -1,4 +1,3 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Senior Lecturer on Senior Lecturer</title>
@@ -6,15 +5,15 @@
     <description>Recent content in Senior Lecturer on Senior Lecturer</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-uk</language>
-    <copyright>&amp;copy; 2023 Steven McDonagh</copyright>
-    <lastBuildDate>Wed, 01 Jan 2020 00:00:00 +0000</lastBuildDate>
-    <atom:link href="/" rel="self" type="application/rss+xml" />
+    <copyright>&amp;copy; 2025 Steven McDonagh</copyright>
+    <lastBuildDate>Tue, 20 Jun 2023 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://smcdonagh.github.io/index.xml" rel="self" type="application/rss+xml" />
+    
     
     <item>
       <title>Learning to Name Classes for Vision and Language Models</title>
       <link>https://smcdonagh.github.io/publication/learning_classnames/</link>
       <pubDate>Mon, 19 Jun 2023 00:00:00 +0000</pubDate>
-      
       <guid>https://smcdonagh.github.io/publication/learning_classnames/</guid>
       <description></description>
     </item>
@@ -23,7 +22,6 @@
       <title>Spread Flows for Manifold Modelling</title>
       <link>https://smcdonagh.github.io/publication/spread_flows/</link>
       <pubDate>Tue, 25 Apr 2023 00:00:00 +0000</pubDate>
-      
       <guid>https://smcdonagh.github.io/publication/spread_flows/</guid>
       <description></description>
     </item>
@@ -32,7 +30,6 @@
       <title>Content-Diverse Comparisons improve IQA</title>
       <link>https://smcdonagh.github.io/publication/content_iqa/</link>
       <pubDate>Thu, 24 Nov 2022 00:00:00 +0000</pubDate>
-      
       <guid>https://smcdonagh.github.io/publication/content_iqa/</guid>
       <description></description>
     </item>
@@ -41,7 +38,6 @@
       <title>Residual Contrastive Learning for Image Reconstruction: Learning Transferable Representations from Noisy Images</title>
       <link>https://smcdonagh.github.io/publication/residual_contrastive/</link>
       <pubDate>Sat, 23 Jul 2022 00:00:00 +0000</pubDate>
-      
       <guid>https://smcdonagh.github.io/publication/residual_contrastive/</guid>
       <description></description>
     </item>
@@ -50,7 +46,6 @@
       <title>CroMo: Cross-Modal Learning for Monocular Depth Estimation</title>
       <link>https://smcdonagh.github.io/publication/cromo/</link>
       <pubDate>Tue, 22 Mar 2022 00:00:00 +0000</pubDate>
-      
       <guid>https://smcdonagh.github.io/publication/cromo/</guid>
       <description></description>
     </item>
@@ -59,7 +54,6 @@
       <title>On the Out-of-distribution Generalization of Probabilistic Image Modelling</title>
       <link>https://smcdonagh.github.io/publication/ood_neurips/</link>
       <pubDate>Tue, 28 Sep 2021 00:00:00 +0000</pubDate>
-      
       <guid>https://smcdonagh.github.io/publication/ood_neurips/</guid>
       <description></description>
     </item>
@@ -68,7 +62,6 @@
       <title>A Multi-Hypothesis Approach to Color Constancy</title>
       <link>https://smcdonagh.github.io/publication/multi_hyp_awb/</link>
       <pubDate>Sun, 14 Jun 2020 00:00:00 +0000</pubDate>
-      
       <guid>https://smcdonagh.github.io/publication/multi_hyp_awb/</guid>
       <description></description>
     </item>
@@ -77,7 +70,6 @@
       <title>Formulating Camera-Adaptive Color Constancy as a Few-shot Meta-Learning Problem</title>
       <link>https://smcdonagh.github.io/publication/meta_awb/</link>
       <pubDate>Sun, 27 Oct 2019 00:00:00 +0000</pubDate>
-      
       <guid>https://smcdonagh.github.io/publication/meta_awb/</guid>
       <description></description>
     </item>
@@ -86,7 +78,6 @@
       <title>SteReFo: Efficient Image Refocusing with Stereo Vision</title>
       <link>https://smcdonagh.github.io/publication/sterefo/</link>
       <pubDate>Sat, 26 Oct 2019 00:00:00 +0000</pubDate>
-      
       <guid>https://smcdonagh.github.io/publication/sterefo/</guid>
       <description></description>
     </item>
@@ -95,7 +86,6 @@
       <title>Attention U-Net: Learning Where to Look for the Pancreas</title>
       <link>https://smcdonagh.github.io/publication/attention_unet/</link>
       <pubDate>Wed, 04 Jul 2018 00:00:00 +0000</pubDate>
-      
       <guid>https://smcdonagh.github.io/publication/attention_unet/</guid>
       <description></description>
     </item>
@@ -104,7 +94,6 @@
       <title>Context-Sensitive Super-Resolution for Fast Fetal Magnetic Resonance Imaging</title>
       <link>https://smcdonagh.github.io/publication/sr_for_svr/</link>
       <pubDate>Mon, 01 May 2017 00:00:00 +0000</pubDate>
-      
       <guid>https://smcdonagh.github.io/publication/sr_for_svr/</guid>
       <description></description>
     </item>
@@ -113,7 +102,6 @@
       <title>Ensembles of Multiple Models and Architectures for Robust Brain Tumour Segmentation</title>
       <link>https://smcdonagh.github.io/publication/emma/</link>
       <pubDate>Sat, 01 Apr 2017 00:00:00 +0000</pubDate>
-      
       <guid>https://smcdonagh.github.io/publication/emma/</guid>
       <description></description>
     </item>
@@ -122,7 +110,6 @@
       <title>Predicting Slice-to-Volume Transformation in Presence of Arbitrary Subject Motion</title>
       <link>https://smcdonagh.github.io/publication/regfree_align/</link>
       <pubDate>Wed, 01 Mar 2017 00:00:00 +0000</pubDate>
-      
       <guid>https://smcdonagh.github.io/publication/regfree_align/</guid>
       <description></description>
     </item>
@@ -131,7 +118,6 @@
       <title>PVR: Patch-to-Volume Reconstruction for Large Area Motion Correction of Fetal MRI</title>
       <link>https://smcdonagh.github.io/publication/pvr/</link>
       <pubDate>Wed, 01 Feb 2017 00:00:00 +0000</pubDate>
-      
       <guid>https://smcdonagh.github.io/publication/pvr/</guid>
       <description></description>
     </item>
@@ -140,9 +126,8 @@
       <title>Example Talk</title>
       <link>https://smcdonagh.github.io/talk/example-talk/</link>
       <pubDate>Sun, 01 Jan 2017 00:00:00 +0000</pubDate>
-      
       <guid>https://smcdonagh.github.io/talk/example-talk/</guid>
-      <description>&lt;p&gt;Embed your slides or video here using &lt;a href=&#34;https://gcushen.github.io/hugo-academic-demo/post/writing-markdown-latex/&#34; target=&#34;_blank&#34;&gt;shortcodes&lt;/a&gt;. Further details can easily be added using &lt;em&gt;Markdown&lt;/em&gt; and $\rm \LaTeX$ math code.&lt;/p&gt;
+      <description>&lt;p&gt;Embed your slides or video here using &lt;a href=&#34;https://gcushen.github.io/hugo-academic-demo/post/writing-markdown-latex/&#34;&gt;shortcodes&lt;/a&gt;. Further details can easily be added using &lt;em&gt;Markdown&lt;/em&gt; and $\rm \LaTeX$ math code.&lt;/p&gt;
 </description>
     </item>
     
