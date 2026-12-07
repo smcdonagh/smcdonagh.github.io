@@ -11,14 +11,6 @@
     
     
     <item>
-      <title>Causal Spatio-Temporal Neural Distance Fields for Counterfactual Cardiac Anatomy</title>
-      <link>https://smcdonagh.github.io/publication/causal_cardiac_sdf/</link>
-      <pubDate>Thu, 15 Oct 2026 00:00:00 +0000</pubDate>
-      <guid>https://smcdonagh.github.io/publication/causal_cardiac_sdf/</guid>
-      <description></description>
-    </item>
-    
-    <item>
       <title>Why Do Vision Language Models Struggle To Recognize Human Emotions?</title>
       <link>https://smcdonagh.github.io/publication/vlm_emotions/</link>
       <pubDate>Tue, 08 Sep 2026 00:00:00 +0000</pubDate>
@@ -47,6 +39,14 @@
       <link>https://smcdonagh.github.io/publication/concept_adv/</link>
       <pubDate>Thu, 23 Apr 2026 00:00:00 +0000</pubDate>
       <guid>https://smcdonagh.github.io/publication/concept_adv/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Causal Spatio-Temporal Neural Distance Fields for Counterfactual Cardiac Anatomy</title>
+      <link>https://smcdonagh.github.io/publication/causal_cardiac_sdf/</link>
+      <pubDate>Thu, 15 Jan 2026 00:00:00 +0000</pubDate>
+      <guid>https://smcdonagh.github.io/publication/causal_cardiac_sdf/</guid>
       <description></description>
     </item>
     

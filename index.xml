@@ -6,17 +6,9 @@
     <generator>Hugo -- gohugo.io</generator>
     <language>en-uk</language>
     <copyright>&amp;copy; 2025 Steven McDonagh</copyright>
-    <lastBuildDate>Thu, 15 Oct 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Sep 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://smcdonagh.github.io/index.xml" rel="self" type="application/rss+xml" />
     
-    
-    <item>
-      <title>Causal Spatio-Temporal Neural Distance Fields for Counterfactual Cardiac Anatomy</title>
-      <link>https://smcdonagh.github.io/publication/causal_cardiac_sdf/</link>
-      <pubDate>Thu, 15 Oct 2026 00:00:00 +0000</pubDate>
-      <guid>https://smcdonagh.github.io/publication/causal_cardiac_sdf/</guid>
-      <description></description>
-    </item>
     
     <item>
       <title>Why Do Vision Language Models Struggle To Recognize Human Emotions?</title>
@@ -47,6 +39,14 @@
       <link>https://smcdonagh.github.io/publication/concept_adv/</link>
       <pubDate>Thu, 23 Apr 2026 00:00:00 +0000</pubDate>
       <guid>https://smcdonagh.github.io/publication/concept_adv/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Causal Spatio-Temporal Neural Distance Fields for Counterfactual Cardiac Anatomy</title>
+      <link>https://smcdonagh.github.io/publication/causal_cardiac_sdf/</link>
+      <pubDate>Thu, 15 Jan 2026 00:00:00 +0000</pubDate>
+      <guid>https://smcdonagh.github.io/publication/causal_cardiac_sdf/</guid>
       <description></description>
     </item>
     
