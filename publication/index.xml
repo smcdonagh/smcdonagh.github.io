@@ -19,6 +19,14 @@
     </item>
     
     <item>
+      <title>Benchmarking Self-Supervised Learning Methods for Accelerated MRI Reconstruction</title>
+      <link>https://smcdonagh.github.io/publication/ssibench_mri/</link>
+      <pubDate>Sat, 29 Aug 2026 00:00:00 +0000</pubDate>
+      <guid>https://smcdonagh.github.io/publication/ssibench_mri/</guid>
+      <description></description>
+    </item>
+    
+    <item>
       <title>Beyond Pixel Histories: World Models with Persistent 3D State</title>
       <link>https://smcdonagh.github.io/publication/persist_world_models/</link>
       <pubDate>Mon, 06 Jul 2026 00:00:00 +0000</pubDate>
@@ -83,6 +91,14 @@
     </item>
     
     <item>
+      <title>Multi-task Learning with 3D-Aware Regularization</title>
+      <link>https://smcdonagh.github.io/publication/mtl_3d_aware/</link>
+      <pubDate>Tue, 07 May 2024 00:00:00 +0000</pubDate>
+      <guid>https://smcdonagh.github.io/publication/mtl_3d_aware/</guid>
+      <description></description>
+    </item>
+    
+    <item>
       <title>Label-Efficient Object Detection via Region Proposal Network Pre-Training</title>
       <link>https://smcdonagh.github.io/publication/rpn_pretraining/</link>
       <pubDate>Mon, 01 Apr 2024 00:00:00 +0000</pubDate>
@@ -111,22 +127,6 @@
       <link>https://smcdonagh.github.io/publication/spread_flows/</link>
       <pubDate>Tue, 25 Apr 2023 00:00:00 +0000</pubDate>
       <guid>https://smcdonagh.github.io/publication/spread_flows/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>Content-Diverse Comparisons improve IQA</title>
-      <link>https://smcdonagh.github.io/publication/content_iqa/</link>
-      <pubDate>Thu, 24 Nov 2022 00:00:00 +0000</pubDate>
-      <guid>https://smcdonagh.github.io/publication/content_iqa/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>Residual Contrastive Learning for Image Reconstruction: Learning Transferable Representations from Noisy Images</title>
-      <link>https://smcdonagh.github.io/publication/residual_contrastive/</link>
-      <pubDate>Sat, 23 Jul 2022 00:00:00 +0000</pubDate>
-      <guid>https://smcdonagh.github.io/publication/residual_contrastive/</guid>
       <description></description>
     </item>
     
