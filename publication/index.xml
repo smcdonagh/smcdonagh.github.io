@@ -51,6 +51,14 @@
     </item>
     
     <item>
+      <title>GaussianHeadTalk: Wobble-Free 3D Talking Heads with Audio Driven Gaussian Splatting</title>
+      <link>https://smcdonagh.github.io/publication/gaussianheadtalk/</link>
+      <pubDate>Sun, 08 Mar 2026 00:00:00 +0000</pubDate>
+      <guid>https://smcdonagh.github.io/publication/gaussianheadtalk/</guid>
+      <description></description>
+    </item>
+    
+    <item>
       <title>Causal Spatio-Temporal Neural Distance Fields for Counterfactual Cardiac Anatomy</title>
       <link>https://smcdonagh.github.io/publication/causal_cardiac_sdf/</link>
       <pubDate>Thu, 15 Jan 2026 00:00:00 +0000</pubDate>
@@ -119,14 +127,6 @@
       <link>https://smcdonagh.github.io/publication/learning_classnames/</link>
       <pubDate>Tue, 20 Jun 2023 00:00:00 +0000</pubDate>
       <guid>https://smcdonagh.github.io/publication/learning_classnames/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>Tunable Convolutions with Parametric Multi-Loss Optimization</title>
-      <link>https://smcdonagh.github.io/publication/tunable_convolutions/</link>
-      <pubDate>Mon, 19 Jun 2023 00:00:00 +0000</pubDate>
-      <guid>https://smcdonagh.github.io/publication/tunable_convolutions/</guid>
       <description></description>
     </item>
     
