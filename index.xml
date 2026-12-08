@@ -6,9 +6,17 @@
     <generator>Hugo -- gohugo.io</generator>
     <language>en-uk</language>
     <copyright>&amp;copy; 2026 Steven McDonagh</copyright>
-    <lastBuildDate>Tue, 08 Sep 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 06 Jan 2027 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://smcdonagh.github.io/index.xml" rel="self" type="application/rss+xml" />
     
+    
+    <item>
+      <title>Do View-Consistent Representations Matter for Camera-Controlled Video Generation?</title>
+      <link>https://smcdonagh.github.io/publication/vicodr/</link>
+      <pubDate>Wed, 06 Jan 2027 00:00:00 +0000</pubDate>
+      <guid>https://smcdonagh.github.io/publication/vicodr/</guid>
+      <description></description>
+    </item>
     
     <item>
       <title>Why Do Vision Language Models Struggle To Recognize Human Emotions?</title>
@@ -119,14 +127,6 @@
       <link>https://smcdonagh.github.io/publication/rpn_pretraining/</link>
       <pubDate>Mon, 01 Apr 2024 00:00:00 +0000</pubDate>
       <guid>https://smcdonagh.github.io/publication/rpn_pretraining/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>Learning to Name Classes for Vision and Language Models</title>
-      <link>https://smcdonagh.github.io/publication/learning_classnames/</link>
-      <pubDate>Tue, 20 Jun 2023 00:00:00 +0000</pubDate>
-      <guid>https://smcdonagh.github.io/publication/learning_classnames/</guid>
       <description></description>
     </item>
     
