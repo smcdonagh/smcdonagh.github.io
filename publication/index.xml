@@ -91,6 +91,14 @@
     </item>
     
     <item>
+      <title>MULAN: A Multi Layer Annotated Dataset for Controllable Text-to-Image Generation</title>
+      <link>https://smcdonagh.github.io/publication/mulan_dataset/</link>
+      <pubDate>Mon, 17 Jun 2024 00:00:00 +0000</pubDate>
+      <guid>https://smcdonagh.github.io/publication/mulan_dataset/</guid>
+      <description></description>
+    </item>
+    
+    <item>
       <title>Multi-task Learning with 3D-Aware Regularization</title>
       <link>https://smcdonagh.github.io/publication/mtl_3d_aware/</link>
       <pubDate>Tue, 07 May 2024 00:00:00 +0000</pubDate>
@@ -119,14 +127,6 @@
       <link>https://smcdonagh.github.io/publication/tunable_convolutions/</link>
       <pubDate>Mon, 19 Jun 2023 00:00:00 +0000</pubDate>
       <guid>https://smcdonagh.github.io/publication/tunable_convolutions/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>Spread Flows for Manifold Modelling</title>
-      <link>https://smcdonagh.github.io/publication/spread_flows/</link>
-      <pubDate>Tue, 25 Apr 2023 00:00:00 +0000</pubDate>
-      <guid>https://smcdonagh.github.io/publication/spread_flows/</guid>
       <description></description>
     </item>
     
