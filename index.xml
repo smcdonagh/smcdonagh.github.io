@@ -6,9 +6,17 @@
     <generator>Hugo -- gohugo.io</generator>
     <language>en-uk</language>
     <copyright>&amp;copy; 2026 Steven McDonagh</copyright>
-    <lastBuildDate>Wed, 06 Jan 2027 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 26 Apr 2027 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://smcdonagh.github.io/index.xml" rel="self" type="application/rss+xml" />
     
+    
+    <item>
+      <title>Ambient Physics: Training Neural PDE Solvers with Partial Observations</title>
+      <link>https://smcdonagh.github.io/publication/ambient_physics/</link>
+      <pubDate>Mon, 26 Apr 2027 00:00:00 +0000</pubDate>
+      <guid>https://smcdonagh.github.io/publication/ambient_physics/</guid>
+      <description></description>
+    </item>
     
     <item>
       <title>Do View-Consistent Representations Matter for Camera-Controlled Video Generation?</title>
@@ -119,14 +127,6 @@
       <link>https://smcdonagh.github.io/publication/mulan_dataset/</link>
       <pubDate>Mon, 17 Jun 2024 00:00:00 +0000</pubDate>
       <guid>https://smcdonagh.github.io/publication/mulan_dataset/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>Multi-task Learning with 3D-Aware Regularization</title>
-      <link>https://smcdonagh.github.io/publication/mtl_3d_aware/</link>
-      <pubDate>Tue, 07 May 2024 00:00:00 +0000</pubDate>
-      <guid>https://smcdonagh.github.io/publication/mtl_3d_aware/</guid>
       <description></description>
     </item>
     
